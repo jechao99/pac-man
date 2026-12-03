@@ -202,35 +202,6 @@ ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
 ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
 ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
 `;
-            case "image4":
-            case "pacMan":return img`
-1 1 . . . . . . 
-1 1 2 2 2 . . . 
-. 2 2 2 2 2 2 . 
-2 2 2 2 2 1 1 1 
-1 1 1 1 1 5 5 5 
-5 5 5 5 5 5 5 . 
-5 5 5 5 5 5 . . 
-5 5 5 5 5 5 5 . 
-5 5 5 5 5 5 5 5 
-. 5 5 5 5 5 5 5 
-`;
-            case "image1":
-            case "snowGhost":return img`
-. . . . 2 2 2 . . . . 
-. . . 2 f f f 2 . . . 
-. . . 2 f f f 2 . . . 
-. . 2 f f f f f 2 . . 
-. . 2 1 1 1 1 1 2 . . 
-. . 2 1 f 1 f 1 2 . . 
-. 2 2 1 1 4 1 1 2 2 . 
-2 e 1 1 1 1 1 1 1 e 2 
-2 e 1 1 1 f 1 1 1 e 2 
-2 e 1 1 1 1 1 1 1 e 2 
-. 2 1 1 1 f 1 1 1 2 . 
-. 2 1 1 1 1 1 1 1 2 . 
-. . 2 2 2 2 2 2 2 . . 
-`;
             case "image3":
             case "spriteXmasTree":return img`
 .......................................................................777777777777777777.......................................................................
@@ -353,6 +324,35 @@ ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
 ................................................................................................................................................................
 ................................................................................................................................................................
 ................................................................................................................................................................
+`;
+            case "image4":
+            case "pacMan":return img`
+1 1 . . . . . . 
+1 1 2 2 2 . . . 
+. 2 2 2 2 2 2 . 
+2 2 2 2 2 1 1 1 
+1 1 1 1 1 5 5 5 
+5 5 5 5 5 5 5 . 
+5 5 5 5 5 5 . . 
+5 5 5 5 5 5 5 . 
+5 5 5 5 5 5 5 5 
+. 5 5 5 5 5 5 5 
+`;
+            case "image1":
+            case "snowGhost":return img`
+. . . . 2 2 2 . . . . 
+. . . 2 f f f 2 . . . 
+. . . 2 f f f 2 . . . 
+. . 2 f f f f f 2 . . 
+. . 2 1 1 1 1 1 2 . . 
+. . 2 1 f 1 f 1 2 . . 
+. 2 2 1 1 4 1 1 2 2 . 
+2 e 1 1 1 1 1 1 1 e 2 
+2 e 1 1 1 f 1 1 1 e 2 
+2 e 1 1 1 1 1 1 1 e 2 
+. 2 1 1 1 f 1 1 1 2 . 
+. 2 1 1 1 1 1 1 1 2 . 
+. . 2 2 2 2 2 2 2 . . 
 `;
         }
         return null;
